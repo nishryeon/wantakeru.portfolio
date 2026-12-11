@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nurizuan | Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gallery.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="index.html" class="logo">RizSites.<span></span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="education.html">Education</a>
+            <a href="skills.html">Skills</a>
+            <a href="gallery.html" class="active">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- Gallery Hero -->
+    <main>
+
+        <section class="gallery-hero">
+
+            <div class="gallery-hero-content">
+                <p class="section-label"></p>
+
+                <h1>Moments<br>That <span>Matter.</span></h1>
+
+                <p class="hero-description">
+                    A collection of my sports journey, personal lifestyle,
+                    unforgettable experiences and meaningful memories.
+                </p>
+
+                <a href="#gallery" class="gallery-btn">
+                    EXPLORE GALLERY
+                    <span>↗</span>
+                </a>
+            </div>
+
+            <div class="gallery-hero-number">
+                <span></span>
+                <p></p>
+            </div>
+
+        </section>
+
+
+        <!-- Gallery Introduction -->
+        <section class="gallery-intro" id="gallery">
+
+            <div>
+                <p class="section-label">UNFORGETABLE MOMENTS</p>
+                <h2>My Visual<br><span>Diary.</span></h2>
+            </div>
+
+            <p class="intro-description">
+                Every picture tells a story. From the discipline of sports
+                to everyday lifestyle moments, this gallery represents
+                different parts of my personality and journey.
+            </p>
+
+        </section>
+
+
+        <!-- Gallery Filter -->
+        <section class="gallery-section">
+
+          
+
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid">
+
+                <div class="gallery-item" data-category="sports">
+                    <img src="c:\Users\USER\Downloads\GALLERY 1.jpeg" alt="Sports activity">
+                    <div class="image-overlay">
+                        <span></span>
+                        <h3></h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="lifestyle">
+                    <img src="c:\Users\USER\Downloads\GALLERY 2.jpeg" alt="Personal lifestyle">
+                    <div class="image-overlay">
+                        <span></span>
+                        <h3></h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="moments">
+                    <img src="c:\Users\USER\Downloads\GALLEY 3.jpeg" alt="Personal memories">
+                    <div class="image-overlay">
+                        <span></span>
+                        <h3></h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="sports">
+                    <img src="c:\Users\USER\Downloads\GALLERY 4.jpeg" alt="Training session">
+                    <div class="image-overlay">
+                        <span></span>
+                        <h3></h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="lifestyle">
+                    <img src="c:\Users\USER\Downloads\GAMBAR ABOUT 3.jpeg" alt="Lifestyle photography">
+                    <div class="image-overlay">
+                        <span></span>
+                        <h3></h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="moments">
+                    <img src="c:\Users\USER\Downloads\GALLERY 6.jpeg" alt="Special moment">
+                    <div class="image-overlay">
+                        <span>0</span>
+                        <h3></h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="sports">
+                    <img src="c:\Users\USER\Downloads\GALLERY 5.jpeg" alt="Sports lifestyle">
+                    <div class="image-overlay">
+                        <span></span>
+                        <h3></h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="lifestyle">
+                    <img src="c:\Users\USER\Downloads\GALLERY 7.jpeg" alt="Personal collection">
+                    <div class="image-overlay">
+                        <span></span>
+                        <h3></h3>
+                    </div>
+                </div>
+
+                   <div class="gallery-item" data-category="lifestyle">
+                    <img src="c:\Users\USER\Downloads\GALLERY 8.jpeg" alt="Personal collection">
+                    <div class="image-overlay">
+                        <span></span>
+                        <h3></h3>
+                    </div>
+                </div>
+
+                
+
+            </div>
+
+        </section>
+
+
+        <!-- Gallery Quote -->
+        <section class="gallery-quote">
+            <p class="section-label">ONCE IN A LIFETIME</p>
+
+            <h2>
+                "Life is not just about the destination,
+                but every moment along the way."
+            </h2>
+
+            <span>- NURIZUAN -</span>
+        </section>
+
+    </main>
+
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+
+        <button class="lightbox-prev" id="lightboxPrev">&#10094;</button>
+
+        <img src="" alt="Gallery preview" id="lightboxImage">
+
+        <button class="lightbox-next" id="lightboxNext">&#10095;</button>
+
+        <p id="lightboxCaption"></p>
+
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Nurizuan. All Rights Reserved.</p>
+        <p>DESIGNED WITH PURPOSE.</p>
+    </footer>
+
+
+    <script src="gallery.js"></script>
+ <!-- ORIGINAL JAVASCRIPT -->
+    <script src="script.js"></script>
+<script src="script.js"></script>
+<script src="music.js"></script>
+<audio id="background-music" loop>
+    <source src="sound 1.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-toggle">♫ Play Music</button>
+</body>
+</html>

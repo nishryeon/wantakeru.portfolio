@@ -1,0 +1,367 @@
+
+/* ==============================
+   ABOUT PAGE - MINIMALIST DESIGN
+   BLACK & WHITE
+============================== */
+
+
+/* ABOUT PAGE */
+
+.about-page {
+    width: 100%;
+    background: #fff;
+    color: #111;
+}
+
+
+/* GENERAL SECTION */
+
+.about-page section {
+    padding: 80px 10%;
+}
+
+.section-label {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #888;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+
+/* ABOUT HERO */
+
+.about-hero {
+    padding-top: 85px !important;
+}
+
+.about-heading {
+    max-width: 1100px;
+    margin: 0 auto 65px;
+    text-align: left;
+}
+
+.about-heading h1 {
+    font-size: clamp(45px, 6vw, 65px);
+    font-weight: 900;
+    letter-spacing: -4px;
+}
+
+.about-heading h1 span,
+.section-title h2 span,
+.about-text h2 span {
+    color: #888;
+}
+
+.about-heading > p:last-child {
+    color: #777;
+    margin-top: 15px;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+
+/* PROFILE CONTENT */
+
+.about-content {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+
+    align-items: center;
+    gap: 70px;
+}
+
+
+/* PROFILE IMAGE */
+
+.about-image {
+    position: relative;
+    overflow: hidden;
+    background: #eee;
+}
+
+.about-image img {
+    display: block;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: center;
+
+    filter: grayscale(100%);
+    transition: 0.5s ease;
+}
+
+.about-image:hover img {
+    transform: scale(1.04);
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+
+    background: rgba(0, 0, 0, 0.75);
+    color: #fff;
+
+    padding: 18px;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+
+/* PROFILE TEXT */
+
+.about-text .small-heading {
+    font-size: 11px;
+    color: #888;
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.about-text h2 {
+    font-size: clamp(35px, 5vw, 55px);
+    margin-bottom: 18px;
+    letter-spacing: -2px;
+    font-weight: 800;
+}
+
+.about-text > p:not(.small-heading) {
+    color: #666;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+
+/* CONTACT BUTTON */
+
+.about-btn {
+    display: inline-block;
+    margin-top: 15px;
+
+    padding: 15px 25px;
+
+    background: #111;
+    color: #fff;
+
+    text-decoration: none;
+    font-size: 13px;
+
+    transition: 0.3s ease;
+}
+
+.about-btn:hover {
+    background: #777;
+}
+
+.about-btn span {
+    margin-left: 15px;
+}
+
+
+/* SECTION TITLE */
+
+.section-title {
+    max-width: 1100px;
+    margin: 0 auto 40px;
+}
+
+.section-title h2 {
+    font-size: clamp(30px, 5vw, 45px);
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+
+/* PERSONAL INFORMATION */
+
+.personal-info {
+    background: #f7f7f7;
+}
+
+.info-grid {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.info-card {
+    background: #fff;
+    padding: 28px 22px;
+    min-height: 170px;
+
+    transition: 0.3s ease;
+}
+
+.info-card:hover {
+    background: #111;
+    color: #fff;
+    transform: translateY(-6px);
+}
+
+.info-number {
+    font-size: 12px;
+    color: #999;
+}
+
+.info-card h3 {
+    font-size: 15px;
+    margin: 28px 0 10px;
+}
+
+.info-card p {
+    font-size: 13px;
+    color: #888;
+    line-height: 1.6;
+}
+
+.info-card:hover p {
+    color: #bbb;
+}
+
+
+/* INTERESTS */
+
+.interests {
+    background: #fff;
+}
+
+.interest-grid {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.interest-card {
+    padding: 30px 25px;
+    background: #f7f7f7;
+    min-height: 220px;
+
+    transition: 0.3s ease;
+}
+
+.interest-card:hover {
+    background: #111;
+    color: #fff;
+    transform: translateY(-6px);
+}
+
+.interest-icon {
+    font-size: 12px;
+    color: #999;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+}
+
+.interest-card h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.interest-card p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.interest-card:hover p {
+    color: #bbb;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #fff;
+    padding: 25px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+    font-size: 12px;
+    color: #888;
+}
+
+footer a {
+    color: #555;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #111;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .about-image img {
+        height: 450px;
+    }
+
+    .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .interest-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .about-page section {
+        padding: 60px 6%;
+    }
+
+    .about-hero {
+        padding-top: 55px !important;
+    }
+
+    .about-heading {
+        margin-bottom: 40px;
+    }
+
+    .about-heading h1 {
+        letter-spacing: -3px;
+    }
+
+    .about-image img {
+        height: 380px;
+    }
+
+    .about-text h2 {
+        font-size: 36px;
+    }
+
+    .info-grid,
+    .interest-grid {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}

@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nurizuan | Contact</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <h2 class="logo">RizSites.<span></span></h2>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="education.html">Education</a>
+            <a href="skills.html">Skills</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html" class="active">Contact</a>
+        </div>
+
+    </nav>
+
+
+    <!-- CONTACT HERO -->
+    <section class="contact-hero">
+
+        <div class="contact-hero-content">
+
+            <p class="section-label"</p>
+
+            <h1>
+                Let's Talk<span>.</span><br>
+                Let's <span>Connect.</span>
+            </h1>
+
+            <p>
+                
+            </p>
+
+            <a href="#contact-main" class="contact-btn">
+                Contact Me <span>↓</span>
+            </a>
+
+        </div>
+
+        <div class="contact-hero-decoration">
+            <span></span>
+            <p></p>
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT MAIN -->
+    <section class="contact-main" id="contact-main">
+
+        <!-- LEFT INFORMATION -->
+        <div class="contact-information">
+
+            <p class="section-label">CONTACT INFORMATION</p>
+
+            <h2>
+                Get In<br>
+                <span>Touch.</span>
+            </h2>
+
+            <p class="contact-description">
+                I am always open to new opportunities,
+                collaborations and meaningful conversations.
+                Let's create something great together.
+            </p>
+
+
+            <!-- EMAIL -->
+            <div class="contact-detail">
+
+                <div class="contact-icon">@</div>
+
+                <div>
+                    <span>EMAIL ADDRESS</span>
+                    <h3>nurizuan05@gmail.com</h3>
+                </div>
+
+                <button class="copy-email"
+                        type="button"
+                        id="copyEmail">
+                    Copy
+                </button>
+
+            </div>
+
+
+            <!-- LOCATION -->
+            <div class="contact-detail">
+
+                <div class="contact-icon">⌖</div>
+
+                <div>
+                    <span>LOCATION</span>
+                    <h3>Johor, Malaysia</h3>
+                </div>
+
+            </div>
+
+
+            <!-- AVAILABILITY -->
+            <div class="contact-detail">
+
+                <div class="contact-icon">↗</div>
+
+                <div>
+                    <span>AVAILABILITY</span>
+                    <h3>Any Sharing Needed Find Me</h3>
+                </div>
+
+            </div>
+
+
+        
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT CONTACT FORM -->
+        <div class="contact-form-container">
+
+            <div class="form-heading">
+
+                <p class="section-label">SEND A MESSAGE</p>
+
+                <h2>Drop Me A <span>Message.</span></h2>
+
+                <p>
+                    Fill in the details below and I will be happy
+                    to hear from you.
+                </p>
+
+            </div>
+
+
+            <form id="contactForm">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="name">YOUR NAME</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">EMAIL ADDRESS</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="subject">SUBJECT</label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="What is this about?"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="category">MESSAGE CATEGORY</label>
+
+                    <select id="category" name="category" required>
+
+                        <option value="" disabled selected>
+                            Select a category
+                        </option>
+
+                        <option value="General Inquiry">
+                            General Inquiry
+                        </option>
+
+                        <option value="Project Collaboration">
+                            Project Collaboration
+                        </option>
+
+                        <option value="Academic Discussion">
+                            Academic Discussion
+                        </option>
+
+                        <option value="Business Opportunity">
+                            Business Opportunity
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">YOUR MESSAGE</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button type="submit" class="submit-btn">
+
+                    <span>Send Message</span>
+
+                    <span class="submit-arrow">↗</span>
+
+                </button>
+
+                <p class="form-note">
+                    Your message will be prepared in your email application.
+                </p>
+
+                <p class="form-status" id="formStatus"
+                   role="status" aria-live="polite"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT QUOTE -->
+    <section class="contact-quote">
+
+        <p class="section-label">ONE LAST THING</p>
+
+        <h2>
+            Great things<br>
+            start with a <span>conversation.</span>
+        </h2>
+
+        <p>THANK YOU FOR VISITING A PART OF MY LIFE .</p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>&copy; 2026 Nurizuan | My Personal Portfolio</p>
+
+        <p>Designed and Developed by Nurizuan</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="contact.js"></script>
+<script src="music.js"></script>
+</body>
+</html>

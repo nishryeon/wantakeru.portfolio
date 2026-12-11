@@ -1,0 +1,165 @@
+
+/* CINEMATIC INTRO SCREEN */
+* {
+    box-sizing: border-box;
+}
+
+.intro-screen {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    min-height: 600px;
+    background: #080808;
+    color: white;
+    z-index: 99999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* Background light effect */
+.intro-screen::before {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(255,255,255,0.12), transparent 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: lightMove 5s ease-in-out infinite alternate;
+}
+
+.intro-content {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+}
+
+.intro-label {
+    color: #888;
+    font-size: 11px;
+    letter-spacing: 5px;
+    margin-bottom: 35px;
+    animation: fadeUp 1s ease both;
+}
+
+.intro-title {
+    font-size: clamp(45px, 8vw, 100px);
+    line-height: 1.05;
+    letter-spacing: -4px;
+    margin: 0;
+    font-weight: 800;
+    animation: fadeUp 1.2s ease both;
+}
+
+.intro-title span {
+    color: transparent;
+    -webkit-text-stroke: 1px white;
+}
+
+.intro-name {
+    font-size: 15px;
+    letter-spacing: 7px;
+    margin-top: 35px;
+    animation: fadeUp 1.5s ease both;
+}
+
+.intro-role {
+    color: #888;
+    font-size: 11px;
+    letter-spacing: 4px;
+    animation: fadeUp 1.8s ease both;
+}
+
+.intro-line {
+    width: 0;
+    height: 1px;
+    background: white;
+    margin: 35px auto;
+    animation: lineGrow 1.5s ease 1s forwards;
+}
+
+.enter-btn {
+    background: white;
+    color: black;
+    border: 1px solid white;
+    padding: 16px 32px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: 0.4s ease;
+    animation: fadeUp 2s ease both;
+}
+
+.enter-btn:hover {
+    background: transparent;
+    color: white;
+    transform: translateY(-5px);
+}
+
+.enter-btn span {
+    margin-left: 12px;
+}
+
+.intro-footer {
+    position: absolute;
+    bottom: 25px;
+    color: #666;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+body.locked {
+    overflow: hidden;
+}
+
+.intro-screen.hide {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+    pointer-events: none;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes lineGrow {
+    to {
+        width: 180px;
+    }
+}
+
+@keyframes lightMove {
+    from {
+        opacity: 0.4;
+        transform: translate(-60%, -50%);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-40%, -50%);
+    }
+}
+
+@media (max-width: 600px) {
+    .intro-title {
+        letter-spacing: -2px;
+    }
+
+    .intro-name {
+        font-size: 11px;
+        letter-spacing: 4px;
+    }
+}
